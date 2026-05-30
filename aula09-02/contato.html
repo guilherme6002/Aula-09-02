@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - MedAgenda</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">MedAgenda</div>
+
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="especialidades.html">Especialidades</a></li>
+        <li><a href="planos.html">Planos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="form-container">
+
+    <form>
+
+      <h2>Entre em Contato</h2>
+
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="telefone">Telefone</label>
+      <input type="tel" id="telefone" required>
+
+      <label for="cidade">Cidade</label>
+      <input type="text" id="cidade">
+
+      <label for="tipo">Tipo de Atendimento</label>
+      <select id="tipo" required>
+        <option value="">Selecione</option>
+        <option>Consulta</option>
+        <option>Suporte</option>
+        <option>Financeiro</option>
+      </select>
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" rows="5"></textarea>
+
+      <div class="checkbox">
+        <input type="checkbox" id="termos" required>
+        <label for="termos">
+          Aceito os termos de uso
+        </label>
+      </div>
+
+      <button type="submit">Enviar</button>
+
+    </form>
+
+  </section>
+
+  <footer>
+    <p>© 2026 MedAgenda - Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
